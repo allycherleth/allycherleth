@@ -19,7 +19,7 @@ In my current role with Texas A&M Technology Services, I’ve architected ~30 au
 
 <div align="center">
 
-*Actively seeking full-time opportunities in IT Business Systems Analysis, Data Analytics, and IT Operations.*
+*Actively seeking full-time opportunities in IT Business Systems Analysis, Solutions Consulting, IT Consulting, and IT Operations*
 
 [LinkedIn](https://www.linkedin.com/in/ally-herleth) · [Email](mailto:allycherleth@gmail.com)
 
